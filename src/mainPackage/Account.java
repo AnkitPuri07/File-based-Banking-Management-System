@@ -5,10 +5,10 @@ public class Account {
     private String holderName;
     private double balance;
 
-    public Account(double balance, String holderName, String accountNumber) {
-        this.balance = balance;
-        this.holderName = holderName;
+    public Account(String accountNumber, String holderName, double balance) {
         this.accountNumber = accountNumber;
+        this.holderName = holderName;
+        this.balance = balance;
     }
 
     public void setAccountNumber(String accountNumber) {
